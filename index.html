@@ -64,6 +64,13 @@
   </main>
 
   <footer><div class="footer-brand">NOVA<span>/</span></div><p>Technology, reframed.</p><div class="footer-links"><a href="#">Instagram</a><a href="#">LinkedIn</a><a href="#">X</a><a href="#">Privacy</a></div><small>© 2026 NOVA Systems. All rights reserved.</small></footer>
+
+  <button class="chat-launcher" id="chatLauncher" aria-label="Open NOVA assistant"><span class="chat-pulse"></span><span class="chat-icon">✦</span><span class="chat-label">NOVA AI</span></button>
+  <aside class="chatbot" id="chatbot" aria-label="NOVA assistant">
+    <div class="chat-head"><div><strong>NOVA Assistant</strong><small>Online · Ask about our products</small></div><button id="chatClose" aria-label="Close chatbot">×</button></div>
+    <div class="chat-messages" id="chatMessages"><div class="chat-msg bot">Hey! I'm NOVA's assistant. What would you like to know?</div><div class="quick-replies"><button data-question="What is NOVA?">What is NOVA?</button><button data-question="Tell me about Edge One">Edge One</button><button data-question="What products do you make?">Products</button></div></div>
+    <form class="chat-input" id="chatForm"><input id="chatInput" autocomplete="off" placeholder="Type a message..." aria-label="Message" /><button aria-label="Send message">↗</button></form>
+  </aside>
   <script src="script.js"></script>
 </body>
 </html>
